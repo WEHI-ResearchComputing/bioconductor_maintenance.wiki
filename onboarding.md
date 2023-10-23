@@ -1,5 +1,8 @@
 # Onboarding for WEHI Interns
 
+Basic reading material:
+* Bioconductor about: https://www.bioconductor.org/about/
+* Bioconductor paper: https://www.nature.com/articles/nmeth.3252
 * Use devel Bioconductor - https://contributions.bioconductor.org/use-devel.html
 * R packages might be useful - https://r-pkgs.org/
 
