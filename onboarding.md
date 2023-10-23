@@ -5,6 +5,9 @@
 
 ## For schex Bioconductor
 
+* schex paper - https://academic.oup.com/bioinformatics/article/36/7/2291/5651017?login=false
+* schex Bioconductor package - https://bioconductor.org/packages/release/bioc/html/schex.html
+* GitHub repo to fork - https://github.com/SaskiaFreytag/schex
 * Seurat is important - https://satijalab.org/seurat/
 * Osca is important - https://bioconductor.org/books/release/OSCA/ and https://bioconductor.org/books/3.17/OSCA.intro/analysis-overview.html#outline
 * Shiny features can be dropped if too difficult
