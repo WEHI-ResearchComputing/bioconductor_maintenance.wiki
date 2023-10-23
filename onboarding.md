@@ -5,6 +5,7 @@ Basic reading material:
 * Bioconductor paper: https://www.nature.com/articles/nmeth.3252
 * Use devel Bioconductor - https://contributions.bioconductor.org/use-devel.html
 * R packages might be useful - https://r-pkgs.org/
+* Bioconductor on Milton, the WEHI HPC (WEHI staff only link): https://wehieduau.sharepoint.com/sites/rc2/SitePages/Installing-software.aspx#bioconductor
 
 ## For schex Bioconductor
 
