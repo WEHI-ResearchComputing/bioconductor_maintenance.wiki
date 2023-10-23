@@ -1,0 +1,13 @@
+# Onboarding for WEHI Interns
+
+* Use devel Bioconductor - https://contributions.bioconductor.org/use-devel.html
+* R packages might be useful - https://r-pkgs.org/
+
+## For schex Bioconductor
+
+* Seurat is important - https://satijalab.org/seurat/
+* Osca is important - https://bioconductor.org/books/release/OSCA/ and https://bioconductor.org/books/3.17/OSCA.intro/analysis-overview.html#outline
+* Shiny features can be dropped if too difficult
+* Fixing secondary issues optional
+* Improve unit tests optional
+* Data available includes PBMC_small in seurat tutorial and TenxPBMC data from OSCA tutorial
