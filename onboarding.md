@@ -49,7 +49,8 @@ plot_hexbin_density(pbmc_small)
 ```
 
 # Github Basics
-This tutorial is for students who need to modify code base on Github, but have no experience with Git before. Git is a type of *version control system*. When developing in a team setting, version control allows developers to write code locally, before pushing to the remote code base and making the change visible to everyone. It also allows you to save previous versions, so you can revert back to previous versions if errors occur.<br>  
+This tutorial is for students who need to modify code base on Github, but have no experience with Git before.<br>  
+Git is a type of *version control system*. When developing in a team setting, version control allows developers to write code locally, before pushing to the remote code base and making the change visible to everyone. It also allows you to save previous versions, so you can revert back to previous versions if errors occur.<br>  
 **Step 1: Install Git on the local machine**<br>
 Follow instructions at : https://git-scm.com/book/en/v2/Getting-Started-Installing-Git<br>  
 **Step 2: Get the remote repository URL**<br>
