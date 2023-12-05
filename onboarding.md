@@ -22,7 +22,7 @@
 
 # Package set up 
 **1. [R version to download] (https://cran.r-project.org/bin/windows/base/rdevel.html)**<br>
-   (Recommended to download R studio as well)
+&nbsp;&nbsp;&nbsp;(Recommended to download R studio as well)<br>
 **2. Install development version of Bioconductor using code**
 ```
 if (!requireNamespace("BiocManager", quietly=TRUE))
