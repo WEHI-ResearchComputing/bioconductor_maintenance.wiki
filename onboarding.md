@@ -85,7 +85,7 @@ After pushing changes once, git will remember your remote branch and further pus
 ```
 git push
 ```
-Step 7: Last thing to remember - git pull<br>
+**Step 7: Last thing to remember - git pull**<br>
 Remember if you are not the only one working on the project, use git pull each time before you start working on the code. This ensures your local code is up to date with the remote repository, so you are not missing out on changes made by others
 ```
 git pull
