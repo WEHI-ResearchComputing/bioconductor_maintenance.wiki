@@ -1,4 +1,4 @@
-# Onboarding for WEHI Interns
+# Onboarding Reading Material for WEHI Interns
 
 Basic reading material:
 * Bioconductor about: https://www.bioconductor.org/about/
