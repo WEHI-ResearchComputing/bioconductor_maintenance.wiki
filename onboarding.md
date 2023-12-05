@@ -20,23 +20,31 @@
 * Data available includes PBMC_small in seurat tutorial and TenxPBMC data from OSCA tutorial\
 
 
-# Setting up R studio and schex package
-1. R version to download: https://cran.r-project.org/bin/windows/base/rdevel.html
+# Package set up 
+**1. [R version to download] (https://cran.r-project.org/bin/windows/base/rdevel.html)**<br>
    (Recommended to download R studio as well)
-2. Install development version of Bioconductor using code
-   if (!requireNamespace("BiocManager", quietly=TRUE))
-      install.packages("BiocManager")
-   BiocManager::install(version="devel")
-   BiocManager::valid()
-   Install development version of schex
-   install.packages("devtools")
-   devtools::install_github("SaskiaFreytag/schex")
-3. Seurat package is also important for analysis, install using:
-   install.packages('Seurat')
-4. Quick test using the code:
-   library(schex)
-   library(Seurat)
-   data("pbmc_small")
-   pbmc_small <- make_hexbin(pbmc_small, 10, dimension_reduction = "PCA")
-   plot_hexbin_density(pbmc_small)
+**2. Install development version of Bioconductor using code**
+```
+if (!requireNamespace("BiocManager", quietly=TRUE))
+    install.packages("BiocManager")
+BiocManager::install(version="devel")
+BiocManager::valid()
+```
+**3. Install development version of schex**
+```
+install.packages("devtools")
+devtools::install_github("SaskiaFreytag/schex")
+```
+**4. Seurat package is also important for analysis, install using:**
+```
+install.packages('Seurat')
+```
+**5. Quick test using the code:**
+```
+library(schex)
+library(Seurat)
+data("pbmc_small")
+pbmc_small <- make_hexbin(pbmc_small, 10, dimension_reduction = "PCA")
+plot_hexbin_density(pbmc_small)
+```
 
