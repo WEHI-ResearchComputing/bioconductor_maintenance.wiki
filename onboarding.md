@@ -75,11 +75,11 @@ Add the files to local repository using command:
 ```
 git commit -m "message"
 ```
-Note: Ensure that the "message" is meaningful to descirbe the changes made in this commit<br>
+Note: Ensure that the "message" is meaningful to descirbe the changes made in this commit<br>  
 **Step 6: Push changes to remote repository**<br>
 At this step, if you want to make your change visible to everyone, use the following command to push changes to the remote repository. 
 ``` 
-git push -u [branch name]
+git push origin [branch name]
 ```
 After pushing changes once, git will remember your remote branch and further pushs can be made with simply
 ```
