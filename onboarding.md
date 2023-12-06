@@ -87,7 +87,7 @@ git add .
 ```
 To stage only specific files:
 ```
-git add [file name]/[file path]
+git add [filename]
 ```
 **Step 2: Commit changes to local repository**<br>
 Add the files to local repository using command:
