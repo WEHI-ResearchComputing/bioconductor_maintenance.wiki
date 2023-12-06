@@ -58,7 +58,7 @@ At this step, if you want to make your change visible to everyone, use the follo
 ``` 
 git push origin [branch name]
 ```
-After pushing changes once, git will remember your remote branch and further pushs can be made with simply
+After pushing changes once, git will remember your remote branch and further pushes can be made with simply
 ```
 git push
 ```
@@ -74,7 +74,7 @@ git status
 
 To start working on another branch, use:
 ```
-git checkout [new_branch]
+git checkout [branch name]
 ```
 
 To look at all branches, use:
