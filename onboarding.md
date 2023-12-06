@@ -59,7 +59,11 @@ Follow instructions at : https://git-scm.com/book/en/v2/Getting-Started-Installi
 To be able to make changes to the repository, you may need to ask your supervisor for an invitation to the remote repository. Then to clone the code base onto your local machine, copy the repository URL as shown in the following example<br>
 ![git_example](https://github.com/WEHI-ResearchComputing/bioconductor_maintenance/assets/140672028/1bb27cbd-5144-4bed-b04e-a6bb89ca169b)<br>  
 **Step 3: Make a local copy of the repository**<br>
-Open a command line window (E.g. PowerShell on Windows)  on your local machine, change directory to where you want to create the local copy, then clone using
+Open a command line window (E.g. Command Prompt or PowerShell on Windows)  on your local machine, change directory to where you want using
+```
+cd [directory name]
+```
+Then create the local copy, clone using
 ```
 git clone [clone URL]
 ```
