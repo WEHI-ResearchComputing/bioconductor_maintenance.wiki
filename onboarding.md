@@ -81,13 +81,13 @@ To prevent losing uncommitted data, commit or stash your local changes to git fi
 ## Pushing To The Remote Repository
 To make changes to the remote repository, do the following
 **Step 1: Using git to stage changes**<br>
-After making changes to files on your local machine, open command window again to stage the changes. Change directory to where the code is and use command:
+After making changes to files on your local machine, open command window again to stage the changes. Change directory to where the local files are, to add all the files in the folder, use command:
 ```
 git add . 
 ```
 To stage only specific files:
 ```
-git add [filename]
+git add [file name]/[file path]
 ```
 **Step 2: Commit changes to local repository**<br>
 Add the files to local repository using command:
