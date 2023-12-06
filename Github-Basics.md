@@ -51,7 +51,8 @@ You may also need to setup your identity before committing if you haven't done s
 git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
 ```
-Remove --global if you want to set user for this repository only.<br>
+Remove --global if you want to set user for this repository only.
+
 **Step 3: Push changes to remote repository**<br>
 At this step, if you want to make your change visible to everyone, use the following command to push changes to the remote repository. 
 ``` 
