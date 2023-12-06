@@ -117,7 +117,7 @@ git checkout [new_branch]
 
 To look at all branches, use:
 ```
-git branch
+git branch -a
 ```
 
 
