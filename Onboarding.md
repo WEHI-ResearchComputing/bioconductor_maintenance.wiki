@@ -33,7 +33,7 @@ BiocManager::valid()
 **3. Install development version of schex**
 ```
 install.packages("devtools")
-devtools::install_github("SaskiaFreytag/schex")
+devtools::install_github("SaskiaFreytag/schex@devel")
 ```
 **4. Seurat package is also important for analysis, install using:**
 ```
