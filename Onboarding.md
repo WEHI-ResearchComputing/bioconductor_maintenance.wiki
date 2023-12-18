@@ -47,4 +47,10 @@ data("pbmc_small")
 pbmc_small <- make_hexbin(pbmc_small, 10, dimension_reduction = "PCA")
 plot_hexbin_density(pbmc_small)
 ```
-
+**6. Tips**<br>
+After you have cloned the repository and you want to test the changes you've made, instead of pushing the changes first then reinstalling the package, you can use the following to test the changes first.
+```
+library(devtools)
+load_all("path of your cloned schex folder")
+```
+It is suggested to put these in a script, and also add the libraries you use often to the script as well, this way you can load everything easily when you start RStudio.
