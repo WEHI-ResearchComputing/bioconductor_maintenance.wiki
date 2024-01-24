@@ -49,7 +49,7 @@ if (!require("BiocManager", quietly = TRUE))
     install.packages("BiocManager") 
 BiocManager::install("scran") 
 ```
-* Seurat (only used to convert Seurat to SingleCellExperiment):
+* Seurat (only used to show conversion from Seurat to SingleCellExperiment):
 ```
 install.packages('Seurat')
 ```
