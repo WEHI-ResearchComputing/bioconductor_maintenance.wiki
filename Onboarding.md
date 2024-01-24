@@ -26,9 +26,32 @@ BiocManager::valid()
 install.packages("devtools")
 devtools::install_github("SaskiaFreytag/schex@devel")
 ```
-**4. The SingleCellExperiment package is also important for analysis, install using:**
+**4. Packages you may need to install to use Schex:**
+* SingleCellExperiment:
 ```
 install.packages('SingleCellExperiment')
+```
+* TENXPBMCData (The dataset):
+```
+if (!require("BiocManager", quietly = TRUE)) 
+    install.packages("BiocManager") 
+BiocManager::install("TENxPBMCData") 
+```
+* Scater:
+```
+if (!require("BiocManager", quietly = TRUE)) 
+    install.packages("BiocManager") 
+BiocManager::install("scater") 
+```
+* Scran: 
+```
+if (!require("BiocManager", quietly = TRUE)) 
+    install.packages("BiocManager") 
+BiocManager::install("scran") 
+```
+* Seurat (only for to convert Seurat to SingleCellExperiment):
+```
+install.packages('Seurat')
 ```
 **5. Quick test using the code:**
 ```
