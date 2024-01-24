@@ -1,23 +1,17 @@
 # Onboarding for WEHI Interns
 
-## Basic reading material:
+## Basic reading material for Bioconductor and Schex:
 * Bioconductor about: https://www.bioconductor.org/about/
 * Bioconductor contribution: https://contributions.bioconductor.org/index.html and Use devel Bioconductor - https://contributions.bioconductor.org/use-devel.html
 * Bioconductor paper: https://www.nature.com/articles/nmeth.3252
 * R packages might be useful - https://r-pkgs.org/
 * Bioconductor on Milton, the WEHI HPC (WEHI staff only link): https://wehieduau.sharepoint.com/sites/rc2/SitePages/Installing-software.aspx#bioconductor
+* OSCA: Orchestrating Single-Cell Analysis: https://bioconductor.org/books/release/OSCA/
+* Schex Bioconductor Paper: https://academic.oup.com/bioinformatics/article/36/7/2291/5651017?login=false
+* Schex R package information: https://bioconductor.org/packages/release/bioc/html/schex.html
+* Github Repository for R package: https://github.com/SaskiaFreytag/schex
 
-## For schex Bioconductor
-
-* schex paper - https://academic.oup.com/bioinformatics/article/36/7/2291/5651017?login=false
-* schex Bioconductor package - https://bioconductor.org/packages/release/bioc/html/schex.html
-* GitHub repo to fork - https://github.com/SaskiaFreytag/schex
-* Seurat is important - https://satijalab.org/seurat/
-* Osca is important - https://bioconductor.org/books/release/OSCA/ and https://bioconductor.org/books/3.17/OSCA.intro/analysis-overview.html#outline
-* Shiny features can be dropped if too difficult
-* Fixing secondary issues optional
-* Improve unit tests optional
-* Data available includes PBMC_small in seurat tutorial and TenxPBMC data from OSCA tutorial\
+## For schex Bioconductor:
 
 
 # Package set up 
@@ -35,17 +29,21 @@ BiocManager::valid()
 install.packages("devtools")
 devtools::install_github("SaskiaFreytag/schex@devel")
 ```
-**4. Seurat package is also important for analysis, install using:**
+**4. The SingleCellExperiment package is also important for analysis, install using:**
 ```
-install.packages('Seurat')
+install.packages('SingleCellExperiment')
 ```
 **5. Quick test using the code:**
 ```
-library(schex)
-library(Seurat)
-data("pbmc_small")
-pbmc_small <- make_hexbin(pbmc_small, 10, dimension_reduction = "PCA")
-plot_hexbin_density(pbmc_small)
+library(TENxPBMCData)
+library(scater)
+tenx_pbmc3k <- TENxPBMCData(dataset = "pbmc3k")
+rm_ind <- calculateAverage(tenx_pbmc3k) < 0.1
+tenx_pbmc3k <- tenx_pbmc3k[!rm_ind, ]
+tenx_pbmc3k <- logNormCounts(tenx_pbmc3k)
+tenx_pbmc3k <- runPCA(tenx_pbmc3k)
+tenx_pbmc3k <- make_hexbin(tenx_pbmc3k, 10, dimension_reduction = "PCA")
+plot_hexbin_density(tenx_pbmc3k)
 ```
 **6. Tips**<br>
 After you have cloned the repository and you want to test the changes you've made, instead of pushing the changes first then reinstalling the package, you can use the following to test the changes first.
