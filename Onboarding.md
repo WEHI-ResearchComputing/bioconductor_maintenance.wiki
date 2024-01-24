@@ -11,9 +11,6 @@
 * Schex R package information: https://bioconductor.org/packages/release/bioc/html/schex.html
 * Github Repository for R package: https://github.com/SaskiaFreytag/schex
 
-## For schex Bioconductor:
-
-
 # Package set up 
 **1. R version to download** - https://cran.r-project.org/bin/windows/base/rdevel.html<br>
 &nbsp;&nbsp;&nbsp;(Recommended to download R studio as well)<br>
