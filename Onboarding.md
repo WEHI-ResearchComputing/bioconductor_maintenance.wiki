@@ -70,4 +70,16 @@ When working on the package, it is suggested to set your working directory to wh
 ```
 devtools::load_all("schex")
 ```
-It is suggested to put these in a script, and also add the libraries/examples you often use to the script as well, this way you can load everything easily when you start RStudio.
+It is suggested to put these in a script, and also add the libraries/examples you often use to the script as well, this way you can load everything easily when you start RStudio.<br>
+
+If you want to test the changes to a single file, you can tick the "source on save" checkbox instead of having to reload the entire package.
+
+To update the documentation such as DESCRIPTION, NAMESPACE, files in the man folder etc. you can use this command:
+```
+devtools::document("schex")
+```
+
+Initially when you want to view the vignettes using browseVignettes("schex"), it may return no vignettes found, this is because you need to build it locally first, you can do so by using this command:
+```
+devtools::build_vignettes("schex")
+```
