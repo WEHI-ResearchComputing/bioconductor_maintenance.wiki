@@ -66,9 +66,8 @@ tenx_pbmc3k <- make_hexbin(tenx_pbmc3k, 10, dimension_reduction = "PCA")
 plot_hexbin_density(tenx_pbmc3k)
 ```
 **6. Tips**<br>
-After you have cloned the repository and you want to test the changes you've made, instead of pushing the changes first then reinstalling the package, you can use the following to test the changes first.
+When working on the package, it is suggested to set your working directory to where the cloned repository is located, then use devtools to load the schex package from there instead of installing it. This way, when you want to test your code, you don't have to push the changes, then having to reinstall the package. You can simply use the following to load the cloned repository as if it was installed as a package with all your edits:
 ```
-library(devtools)
-load_all("path of your cloned schex folder")
+devtools::load_all("schex")
 ```
-It is suggested to put these in a script, and also add the libraries you use often to the script as well, this way you can load everything easily when you start RStudio.
+It is suggested to put these in a script, and also add the libraries/examples you often use to the script as well, this way you can load everything easily when you start RStudio.
