@@ -79,7 +79,7 @@ To update the documentation such as DESCRIPTION, NAMESPACE, files in the man fol
 devtools::document("schex")
 ```
 
-Initially when you want to view the vignettes using browseVignettes("schex"), it may return no vignettes found, this is because you need to build it locally first, you can do so by using this command:
+Initially when you want to view the vignettes using browseVignettes("schex"), it may return as no vignettes found, this is because you need to build it locally first, you can do so by using this command:
 ```
 devtools::build_vignettes("schex")
 ```
