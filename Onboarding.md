@@ -1,6 +1,7 @@
 # Onboarding for WEHI Interns
 
 ## Basic reading material for Bioconductor and Schex:
+* 2024-02 [schex final presentation from Matthew, Wancheng, and Zimo](https://wehieduau.sharepoint.com/:v:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/schex%20Bioconductor/2024-02%20Schex%20final%20presentation%20Summer%202324%20-%20Matthew,%20Wancheng,%20Zimo.mp4?csf=1&web=1&e=EP9cgg&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 * Bioconductor about: https://www.bioconductor.org/about/
 * Bioconductor contribution: https://contributions.bioconductor.org/index.html and Use devel Bioconductor - https://contributions.bioconductor.org/use-devel.html
 * Bioconductor paper: https://www.nature.com/articles/nmeth.3252
